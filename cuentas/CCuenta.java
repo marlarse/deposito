@@ -1,4 +1,12 @@
 package cuentas;
+
+/**
+ * Clase que representa una cuenta bancaria.
+ * Permite realizar operaciones de ingreso, retirada y consulta de saldo.
+ * 
+ * @author maria
+ */
+
 public class CCuenta {
 
 
@@ -41,10 +49,19 @@ public class CCuenta {
 		this.tipoInterés = tipoInterés;
 	}
 
+	/**
+	 * Constructor de la clase CCuenta.
+	 */
+	
 	public CCuenta()
     {
     }
 
+	
+	/**
+	 * Constructor que inicializa los datos de la cuenta.
+	 */
+	
     public CCuenta(String nom, String cue, double sal, double tipo)
     {
         nombre =nom;
@@ -52,11 +69,21 @@ public class CCuenta {
         saldo=sal;
     }
 
+    
+    /**
+     * Devuelve el saldo actual de la cuenta.
+     */
+    
     public double estado()
     {
         return saldo;
     }
 
+    
+    /**
+     * Realiza un ingreso en la cuenta.
+     */
+    
     public void ingresar(double cantidad) throws Exception
     {
         if (cantidad<0)
@@ -64,6 +91,12 @@ public class CCuenta {
         saldo = saldo + cantidad;
     }
 
+    
+    
+    /**
+     * Realiza una retirada de dinero de la cuenta.
+     */
+    
     public void retirar(double cantidad) throws Exception
     {
         if (cantidad <= 0)
